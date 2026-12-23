@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# Keil MDK 编译产物与 IDE 临时文件
+f103_fatigue/Objects/
+f103_fatigue/Listings/
+f103_fatigue/DebugConfig/
+*.uvguix.*
+*.uvoptx
+*.log
+*.bak
